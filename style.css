@@ -1,0 +1,155 @@
+
+body {
+    margin: 0;
+    background: #eef2f5;
+    font-family: Arial;
+}
+
+.container {
+    width: 1000px;
+    margin: 40px auto;
+    display: flex;
+    background: white;
+    border-radius: 22px;
+    box-shadow: 0 8px 28px rgba(16,24,40,0.08);
+}
+
+.left, .right {
+    width: 50%;
+}
+
+.left {
+    background: #6b46c1; /* purple background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0; /* image will fill the panel */
+    position: relative;
+    overflow: hidden;
+}
+
+.study-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    background: transparent; /* image sits directly on purple */
+    padding: 0;
+    border-radius: 22px 0 0 22px; /* match container left-side rounding */
+}
+
+.right {
+    padding: 48px;
+}
+
+.title {
+    margin: 0;
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.subtitle {
+    margin-top: 6px;
+    color: #6b7280;
+    font-size: 16px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #e6e9ee;
+    background: #fff;
+    box-shadow: inset 0 1px 2px rgba(16,24,40,0.03);
+}
+
+.forgot {
+    display: block;
+    text-align: right;
+    color: #0066ff;
+    text-decoration: none;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.signin {
+    width: 100%;
+    margin-top: 20px;
+    background: linear-gradient(180deg,#007bff 0%,#0066ff 100%);
+    color: white;
+    padding: 14px 18px;
+    border-radius: 12px;
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.divider {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.divider span {
+    background: white;
+    padding: 0 12px;
+    color: #6b7280;
+}
+
+.divider:before {
+    content: '';
+    display: inline-block;
+    vertical-align: middle;
+    width: 36%;
+    height: 1px;
+    background: #e6e9ee;
+    margin-right: 12px;
+}
+
+.divider:after {
+    content: '';
+    display: inline-block;
+    vertical-align: middle;
+    width: 36%;
+    height: 1px;
+    background: #e6e9ee;
+    margin-left: 12px;
+}
+
+.google-btn {
+    width: 100%;
+    background: #fff;
+    border: 1px solid #e6e9ee;
+    padding: 12px 14px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(16,24,40,0.03);
+}
+
+.g-logo {
+    width: 20px;
+    height: 20px;
+    margin-left: 8px;
+}
+
+.signup {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.box {
+    max-width: 420px;
+}
